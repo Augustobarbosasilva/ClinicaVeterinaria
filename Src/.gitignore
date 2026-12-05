@@ -1,0 +1,14 @@
+# Ignorar arquivos compilados do Java
+*.class
+
+# Ignorar o arquivo de dados gerado pelo programa
+Pacientes.txt
+
+# Ignorar pastas de IDEs (VS Code, Eclipse, IntelliJ, NetBeans)
+.vscode/
+.idea/
+.settings/
+.project
+.classpath
+bin/
+out/
